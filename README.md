@@ -130,6 +130,10 @@
 <img src="assets/title-commits.svg" width="100%" alt="06 Commit log — A year of building.">
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/sarveshsinghthakur/sarveshsinghthakur/output/github-contribution-grid-snake.svg" width="100%" alt="Snake animation eating the contribution graph of sarveshsinghthakur">
+</p>
+
+<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sarveshsinghthakur&hide_border=true&background=0D1117&ring=58A6FF&fire=2EA043&currStreakLabel=C9D1D9&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" width="62%" alt="GitHub streak for sarveshsinghthakur">
 </p>
 
