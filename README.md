@@ -2,7 +2,7 @@
   Sarvesh Singh — GitHub profile README (enhanced)
   Keep the assets/ folder alongside this file so the section artwork loads.
   Motion on GitHub comes from animated SVG (assets/hero-3d.svg orbit hero,
-  typing header, waving gradient dividers, contribution snake) — GitHub does not run JS.
+  typing header, waving gradient dividers, loop-flow and skills-orbit banners, contribution snake) — GitHub does not run JS.
 -->
 
 <a href="https://sarveshsingh09.netlify.app/">
@@ -12,6 +12,8 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=17&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Full-Stack+Software+Engineer;Data+Scientist;Cyber+Security+Engineer;Building+useful+systems%2C+shipping+with+intent" alt="Full-Stack Software Engineer · Data Scientist · Cyber Security Engineer">
 </p>
+
+<img src="assets/loop-flow-3d.svg" width="100%" alt="Loop flow animation — Reason, Act, Observe, Learn, Repeat">
 
 <p align="center">
   <a href="https://sarveshsingh09.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-sarveshsingh09.netlify.app-1F6FEB?style=for-the-badge&labelColor=0D1117&logoColor=E6EDF3&logo=googlechrome" alt="Portfolio"></a>
@@ -96,6 +98,7 @@
 
 <img src="assets/title-toolkit.svg" width="100%" alt="05 Toolkit — The tools I reach for.">
 <img src="assets/toolkit.svg" width="100%" alt="Toolkit: languages, web/backend, data science and AI, databases, security/ops, and tools">
+<img src="assets/skills-orbit-3d.svg" width="100%" alt="My tech orbit: Python, TypeScript, JavaScript, FastAPI, Django, PostgreSQL, React, Next.js, Docker and LangGraph orbiting the SS core">
 
 <p align="center">
   <i>Languages · Web/Backend · Data Science & AI · Databases · Security/Ops · Tools</i>
