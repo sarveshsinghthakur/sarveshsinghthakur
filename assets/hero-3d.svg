@@ -52,6 +52,7 @@
     <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" keyTimes="0;.5;1" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
     <rect x="48" y="62" width="168" height="30" rx="15" fill="#161B22" stroke="#58A6FF" stroke-opacity=".7"/>
     <text x="132" y="82" text-anchor="middle" font-size="11" font-weight="600" letter-spacing="3" fill="#58A6FF">SARVESH ORIGINAL</text>
+    <text x="48" y="162" font-size="64" font-weight="800" fill="#E6EDF3">Sarvesh Singh</text>
     <text x="48" y="162" font-size="64" font-weight="800" fill="url(#sheen)">Sarvesh Singh</text>
     <rect x="50" y="180" width="190" height="4" rx="2" fill="url(#accent)">
       <animate attributeName="width" values="190;280;190" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
