@@ -133,5 +133,5 @@
       <animate attributeName="opacity" values=".9;.2;.9" dur="4.4s" begin="-1.5s" repeatCount="indefinite"/>
     </path>
   </g>
-<g opacity="0"><animateMotion dur="9s" begin="2s" repeatCount="indefinite" path="url(#cometP)"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.55;1" dur="9s" begin="2s" repeatCount="indefinite"/><polygon points="-78,-5 0,0 -78,6" fill="#58A6FF" opacity=".55"/><circle cx="0" cy="0" r="5" fill="#FFFFFF" filter="url(#glow)"/></g>
+<g opacity="0"><animateMotion dur="9s" begin="2s" repeatCount="indefinite" path="M 790 30 L 1170 165"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.55;1" dur="9s" begin="2s" repeatCount="indefinite"/><polygon points="-78,-5 0,0 -78,6" fill="#58A6FF" opacity=".55"/><circle cx="0" cy="0" r="5" fill="#FFFFFF" filter="url(#glow)"/></g>
 </svg>
