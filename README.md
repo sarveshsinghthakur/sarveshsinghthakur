@@ -6,14 +6,14 @@
 -->
 
 <a href="https://sarveshsingh09.netlify.app/">
-  <img src="assets/hero-3d.svg?v=3" width="100%" alt="Sarvesh Singh — Full-Stack Software Engineer, Data Scientist, and Cyber Security Engineer">
+  <img src="assets/hero-3d.svg?v=4" width="100%" alt="Sarvesh Singh — Full-Stack Software Engineer, Data Scientist, and Cyber Security Engineer">
 </a>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=17&pause=900&color=111111&center=true&vCenter=true&width=720&lines=Full-Stack+Software+Engineer;Data+Scientist;Cyber+Security+Engineer;Building+useful+systems%2C+shipping+with+intent" alt="Full-Stack Software Engineer · Data Scientist · Cyber Security Engineer">
 </p>
 
-<img src="assets/loop-flow-3d.svg?v=3" width="100%" alt="Loop flow animation — Reason, Act, Observe, Learn, Repeat">
+<img src="assets/loop-flow-3d.svg?v=4" width="100%" alt="Loop flow animation — Reason, Act, Observe, Learn, Repeat">
 
 <p align="center">
   <a href="https://sarveshsingh09.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-sarveshsingh09.netlify.app-111111?style=for-the-badge&labelColor=000000&logoColor=E6EDF3&logo=googlechrome" alt="Portfolio"></a>
@@ -98,7 +98,7 @@
 
 <img src="assets/title-toolkit.svg" width="100%" alt="05 Toolkit — The tools I reach for.">
 <img src="assets/toolkit.svg" width="100%" alt="Toolkit: languages, web/backend, data science and AI, databases, security/ops, and tools">
-<img src="assets/skills-orbit-3d.svg?v=3" width="100%" alt="My tech orbit: Python, TypeScript, JavaScript, FastAPI, Django, PostgreSQL, React, Next.js, Docker and LangGraph orbiting the SS core">
+<img src="assets/skills-orbit-3d.svg?v=4" width="100%" alt="My tech orbit: Python, TypeScript, JavaScript, FastAPI, Django, PostgreSQL, React, Next.js, Docker and LangGraph orbiting the SS core">
 
 <p align="center">
   <i>Languages · Web/Backend · Data Science & AI · Databases · Security/Ops · Tools</i>
