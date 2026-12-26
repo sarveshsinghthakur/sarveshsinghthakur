@@ -101,6 +101,7 @@
 <img src="assets/title-toolkit.svg" width="100%" alt="05 Toolkit — The tools I reach for.">
 <img src="assets/toolkit.svg" width="100%" alt="Toolkit: languages, web/backend, data science and AI, databases, security/ops, and tools">
 <img src="assets/skills-orbit-3d.svg?v=5" width="100%" alt="My tech orbit: Python, TypeScript, JavaScript, FastAPI, Django, PostgreSQL, React, Next.js, Docker and LangGraph orbiting the SS core">
+<img src="assets/motion-squircle-3d.svg?v=1" width="100%" alt="Sarvesh in motion: CODE, DATA, AI, SECURE, SHIP and LOOP squircle tiles bouncing in sequence with a travelling comet">
 
 <p align="center">
   <i>Languages · Web/Backend · Data Science & AI · Databases · Security/Ops · Tools</i>
