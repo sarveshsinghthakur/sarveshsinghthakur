@@ -24,7 +24,9 @@ jobs:
             dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=58A6FF
       - name: Push snake animation to output branch
         run: |
-          cd dist
+          mkdir -p snake-output
+          cp dist/*.svg snake-output/
+          cd snake-output
           git init
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
