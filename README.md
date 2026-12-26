@@ -6,21 +6,21 @@
 -->
 
 <a href="https://sarveshsingh09.netlify.app/">
-  <img src="assets/hero-3d.svg?v=2" width="100%" alt="Sarvesh Singh — Full-Stack Software Engineer, Data Scientist, and Cyber Security Engineer">
+  <img src="assets/hero-3d.svg?v=3" width="100%" alt="Sarvesh Singh — Full-Stack Software Engineer, Data Scientist, and Cyber Security Engineer">
 </a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=17&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Full-Stack+Software+Engineer;Data+Scientist;Cyber+Security+Engineer;Building+useful+systems%2C+shipping+with+intent" alt="Full-Stack Software Engineer · Data Scientist · Cyber Security Engineer">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=17&pause=900&color=111111&center=true&vCenter=true&width=720&lines=Full-Stack+Software+Engineer;Data+Scientist;Cyber+Security+Engineer;Building+useful+systems%2C+shipping+with+intent" alt="Full-Stack Software Engineer · Data Scientist · Cyber Security Engineer">
 </p>
 
-<img src="assets/loop-flow-3d.svg?v=2" width="100%" alt="Loop flow animation — Reason, Act, Observe, Learn, Repeat">
+<img src="assets/loop-flow-3d.svg?v=3" width="100%" alt="Loop flow animation — Reason, Act, Observe, Learn, Repeat">
 
 <p align="center">
-  <a href="https://sarveshsingh09.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-sarveshsingh09.netlify.app-1F6FEB?style=for-the-badge&labelColor=0D1117&logoColor=E6EDF3&logo=googlechrome" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/sarvesh-singh-1a751a28b/"><img src="https://img.shields.io/badge/LinkedIn-sarvesh--singh--1a751a28b-1F6FEB?style=for-the-badge&labelColor=0D1117&logo=linkedin&logoColor=E6EDF3" alt="LinkedIn"></a>
-  <a href="https://leetcode.com/u/sarvesh8882589477/"><img src="https://img.shields.io/badge/LeetCode-sarvesh8882589477-1F6FEB?style=for-the-badge&labelColor=0D1117&logo=leetcode&logoColor=E6EDF3" alt="LeetCode"></a>
-  <a href="mailto:sarvesh8882589477@gmail.com"><img src="https://img.shields.io/badge/Email-sarvesh8882589477@gmail.com-1F6FEB?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=E6EDF3" alt="Email"></a>
-  <a href="https://github.com/sarveshsinghthakur"><img src="https://img.shields.io/badge/GitHub-sarveshsinghthakur-1F6FEB?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=E6EDF3" alt="GitHub"></a>
+  <a href="https://sarveshsingh09.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-sarveshsingh09.netlify.app-111111?style=for-the-badge&labelColor=000000&logoColor=E6EDF3&logo=googlechrome" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/sarvesh-singh-1a751a28b/"><img src="https://img.shields.io/badge/LinkedIn-sarvesh--singh--1a751a28b-111111?style=for-the-badge&labelColor=000000&logo=linkedin&logoColor=E6EDF3" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/u/sarvesh8882589477/"><img src="https://img.shields.io/badge/LeetCode-sarvesh8882589477-111111?style=for-the-badge&labelColor=000000&logo=leetcode&logoColor=E6EDF3" alt="LeetCode"></a>
+  <a href="mailto:sarvesh8882589477@gmail.com"><img src="https://img.shields.io/badge/Email-sarvesh8882589477@gmail.com-111111?style=for-the-badge&labelColor=000000&logo=gmail&logoColor=E6EDF3" alt="Email"></a>
+  <a href="https://github.com/sarveshsinghthakur"><img src="https://img.shields.io/badge/GitHub-sarveshsinghthakur-111111?style=for-the-badge&labelColor=000000&logo=github&logoColor=E6EDF3" alt="GitHub"></a>
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11&height=70&section=footer" width="100%" alt="">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=111111&height=70&section=footer" width="100%" alt="">
 </p>
 
 <img src="assets/title-about.svg" width="100%" alt="01 About — Hello, I'm Sarvesh.">
@@ -42,9 +42,9 @@
 <img src="assets/achievement-motif.svg" width="100%" alt="Recognition: 3rd place at EY Techathon 4.0/IIT Patna Meme Mastermind, 650+ LeetCode problems solved, TCS CodeVita Season 13 global rank 12583, 54 public GitHub repositories and 20+ built projects.">
 
 <p align="center">
-  <a href="https://leetcode.com/u/sarvesh8882589477/"><img src="https://img.shields.io/badge/650%2B-LeetCode_Problems_Solved-1F6FEB?style=for-the-badge&labelColor=0D1117&logo=leetcode&logoColor=E6EDF3" alt="650+ LeetCode problems solved"></a>
-  <a href="https://leetcode.com/u/sarvesh8882589477/"><img src="https://img.shields.io/badge/TCS_CodeVita_S13-Global_Rank_12583-1F6FEB?style=for-the-badge&labelColor=0D1117&logo=leetcode&logoColor=E6EDF3" alt="TCS CodeVita Season 13 global rank 12583"></a>
-  <a href="https://github.com/sarveshsinghthakur?tab=repositories"><img src="https://img.shields.io/badge/GitHub-54_Public_Repositories-1F6FEB?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=E6EDF3" alt="54 public GitHub repositories"></a>
+  <a href="https://leetcode.com/u/sarvesh8882589477/"><img src="https://img.shields.io/badge/650%2B-LeetCode_Problems_Solved-111111?style=for-the-badge&labelColor=000000&logo=leetcode&logoColor=E6EDF3" alt="650+ LeetCode problems solved"></a>
+  <a href="https://leetcode.com/u/sarvesh8882589477/"><img src="https://img.shields.io/badge/TCS_CodeVita_S13-Global_Rank_12583-111111?style=for-the-badge&labelColor=000000&logo=leetcode&logoColor=E6EDF3" alt="TCS CodeVita Season 13 global rank 12583"></a>
+  <a href="https://github.com/sarveshsinghthakur?tab=repositories"><img src="https://img.shields.io/badge/GitHub-54_Public_Repositories-111111?style=for-the-badge&labelColor=000000&logo=github&logoColor=E6EDF3" alt="54 public GitHub repositories"></a>
 </p>
 
 <img src="assets/title-work.svg" width="100%" alt="04 Selected work — Products, not assignments.">
@@ -98,14 +98,14 @@
 
 <img src="assets/title-toolkit.svg" width="100%" alt="05 Toolkit — The tools I reach for.">
 <img src="assets/toolkit.svg" width="100%" alt="Toolkit: languages, web/backend, data science and AI, databases, security/ops, and tools">
-<img src="assets/skills-orbit-3d.svg?v=2" width="100%" alt="My tech orbit: Python, TypeScript, JavaScript, FastAPI, Django, PostgreSQL, React, Next.js, Docker and LangGraph orbiting the SS core">
+<img src="assets/skills-orbit-3d.svg?v=3" width="100%" alt="My tech orbit: Python, TypeScript, JavaScript, FastAPI, Django, PostgreSQL, React, Next.js, Docker and LangGraph orbiting the SS core">
 
 <p align="center">
   <i>Languages · Web/Backend · Data Science & AI · Databases · Security/Ops · Tools</i>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,fastapi,django,nextjs,react,postgres,redis,docker,aws,opencv&theme=dark&perline=12" alt="Toolkit icons: Python, TypeScript, JavaScript, FastAPI, Django, Next.js, React, PostgreSQL, Redis, Docker, AWS, OpenCV">
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,fastapi,django,nextjs,react,postgres,redis,docker,aws,opencv&theme=light&perline=12" alt="Toolkit icons: Python, TypeScript, JavaScript, FastAPI, Django, Next.js, React, PostgreSQL, Redis, Docker, AWS, OpenCV">
 </p>
 
 <p align="center">
@@ -127,7 +127,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11&height=70&section=footer" width="100%" alt="">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=111111&height=70&section=footer" width="100%" alt="">
 </p>
 
 <img src="assets/title-commits.svg" width="100%" alt="06 Commit log — A year of building.">
@@ -137,11 +137,11 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sarveshsinghthakur&hide_border=true&background=0D1117&ring=58A6FF&fire=2EA043&currStreakLabel=C9D1D9&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" width="62%" alt="GitHub streak for sarveshsinghthakur">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sarveshsinghthakur&hide_border=true&background=FFFFFF&ring=111111&fire=111111&currStreakLabel=111111&sideLabels=666666&currStreakNum=111111&sideNums=111111&dates=888888" width="62%" alt="GitHub streak for sarveshsinghthakur">
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sarveshsinghthakur&theme=github_dark" width="84%" alt="Contribution overview for sarveshsinghthakur">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sarveshsinghthakur&theme=github" width="84%" alt="Contribution overview for sarveshsinghthakur">
 </p>
 
 <img src="assets/title-certifications.svg" width="100%" alt="07 Certifications — Verified credentials.">
@@ -156,11 +156,11 @@
 <img src="assets/title-connect.svg" width="100%" alt="08 Connect — Let's build something worth explaining.">
 
 <p align="center">
-  <a href="mailto:sarvesh8882589477@gmail.com"><img src="https://img.shields.io/badge/Email-sarvesh8882589477@gmail.com-1F6FEB?style=for-the-badge&labelColor=0D1117&logo=gmail&logoColor=E6EDF3" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/sarvesh-singh-1a751a28b/"><img src="https://img.shields.io/badge/LinkedIn-Sarvesh_Singh-1F6FEB?style=for-the-badge&labelColor=0D1117&logo=linkedin&logoColor=E6EDF3" alt="LinkedIn"></a>
-  <a href="https://github.com/sarveshsinghthakur"><img src="https://img.shields.io/badge/GitHub-sarveshsinghthakur-1F6FEB?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=E6EDF3" alt="GitHub"></a>
-  <a href="https://sarveshsingh09.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-sarveshsingh09.netlify.app-1F6FEB?style=for-the-badge&labelColor=0D1117&logo=googlechrome&logoColor=E6EDF3" alt="Portfolio"></a>
-  <a href="https://leetcode.com/u/sarvesh8882589477/"><img src="https://img.shields.io/badge/LeetCode-sarvesh8882589477-1F6FEB?style=for-the-badge&labelColor=0D1117&logo=leetcode&logoColor=E6EDF3" alt="LeetCode"></a>
+  <a href="mailto:sarvesh8882589477@gmail.com"><img src="https://img.shields.io/badge/Email-sarvesh8882589477@gmail.com-111111?style=for-the-badge&labelColor=000000&logo=gmail&logoColor=E6EDF3" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/sarvesh-singh-1a751a28b/"><img src="https://img.shields.io/badge/LinkedIn-Sarvesh_Singh-111111?style=for-the-badge&labelColor=000000&logo=linkedin&logoColor=E6EDF3" alt="LinkedIn"></a>
+  <a href="https://github.com/sarveshsinghthakur"><img src="https://img.shields.io/badge/GitHub-sarveshsinghthakur-111111?style=for-the-badge&labelColor=000000&logo=github&logoColor=E6EDF3" alt="GitHub"></a>
+  <a href="https://sarveshsingh09.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-sarveshsingh09.netlify.app-111111?style=for-the-badge&labelColor=000000&logo=googlechrome&logoColor=E6EDF3" alt="Portfolio"></a>
+  <a href="https://leetcode.com/u/sarvesh8882589477/"><img src="https://img.shields.io/badge/LeetCode-sarvesh8882589477-111111?style=for-the-badge&labelColor=000000&logo=leetcode&logoColor=E6EDF3" alt="LeetCode"></a>
 </p>
 
 <p align="center">
@@ -172,5 +172,5 @@
 </a>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer&text=Thanks%20for%20visiting&fontSize=28&fontAlignY=45&fontColor=ffffff&animation=fadeIn&fontStyle=bold" width="100%" alt="Thanks for visiting">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=111111&height=150&section=footer&text=Thanks%20for%20visiting&fontSize=28&fontAlignY=45&fontColor=ffffff&animation=fadeIn&fontStyle=bold" width="100%" alt="Thanks for visiting">
 </p>
