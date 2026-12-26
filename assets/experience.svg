@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="Experience timeline for Sarvesh Singh">
   <rect width="1200" height="520" fill="#0D1117"/>
+  <g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" keyTimes="0;.5;1" dur="7s" begin="-3.9s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1"/>
   <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15">
     <text x="44" y="48" font-size="18" font-weight="600" fill="#58A6FF">Grand Ortus Solution Private Limited</text><text x="44" y="72" fill="#E6EDF3">Software Developer &amp; Cyber Security Engineer · Oct 2026 – Present</text><text x="44" y="94" fill="#9DA7B3">Cyber security clients, company web properties, feature delivery, SEO/AEO.</text>
 
@@ -12,4 +13,5 @@
     <text x="44" y="400" font-size="18" font-weight="600" fill="#58A6FF">Bharat Internships · LetGlobe · AmpleTrails</text><text x="44" y="424" fill="#E6EDF3">Frontend / UI-UX-Web / Technical Support roles · 2023 – 2024</text><text x="44" y="446" fill="#9DA7B3">React apps (Toolspedia, NewsLoop, Chat-Room), UI/UX and REST work, enterprise biometric support.</text>
   </g>
   <text x="44" y="494" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7D8590">Education: B.Tech ECE, DCRUST (CGPA 7.75, 2022–2026) · Dev Samaj Vidya Niketan School, Gurgaon (86%, 88%).</text>
+  </g>
 </svg>
